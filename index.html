@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jangue | Creative Company</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="#home">Jangue.</a>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#our-profile">Profile</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#message-us">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content-box">
+                <h1 id="welcome-message">Hi User, Welcome!</h1>
+                <p>Discover innovation and creativity with Jangue.</p>
+            </div>
+        </section>
+
+        <section id="our-profile">
+            <h2 class="section-title">Our Profile</h2>
+            <div class="city-container">
+                <div class="city-card">
+                    <h3>Visi Kami</h3>
+                    <p>Menjadi pelopor dalam solusi digital yang kreatif dan inovatif di tingkat global.</p>
+                </div>
+                <div class="city-card">
+                    <h3>Misi Kami</h3>
+                    <p>Memberikan produk berkualitas tinggi yang melampaui ekspektasi klien melalui kolaborasi dan teknologi.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="portfolio">
+            <h2 class="section-title">Our Masterpieces</h2>
+            <p class="section-subtitle">Beberapa proyek yang telah kami ciptakan dengan penuh dedikasi.</p>
+        </section>
+
+        <section id="message-us">
+             <h2 class="section-title">Get In Touch</h2>
+            <div class="form-wrapper">
+                <div class="form-container">
+                    <form id="message-form" onsubmit="return validateForm()">
+                        <div class="form-group">
+                            <label for="full-name">Nama Lengkap</label>
+                            <input type="text" id="full-name" name="fullName" placeholder="Nama Anda">
+                        </div>
+                        <div class="form-group">
+                            <label for="birth-date">Tanggal Lahir</label>
+                            <input type="date" id="birth-date" name="birthDate">
+                        </div>
+                        <div class="form-group">
+                            <label>Jenis Kelamin</label>
+                            <div class="radio-group">
+                                 <input type="radio" id="male" name="gender" value="Laki-laki">
+                                 <label for="male">Laki-laki</label>
+                                 <input type="radio" id="female" name="gender" value="Perempuan">
+                                 <label for="female">Perempuan</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="messages">Pesan</label>
+                            <textarea id="messages" name="messages" rows="5" placeholder="Tulis pesan Anda di sini..."></textarea>
+                        </div>
+                        <button type="submit">Kirim Pesan</button>
+                    </form>
+                    <div class="form-output">
+                        <h3>Data Terkirim:</h3>
+                        <p><strong>Waktu:</strong> <span id="current-time">-</span></p>
+                        <hr>
+                        <p><strong>Nama:</strong> <span id="output-name">-</span></p>
+                        <p><strong>Lahir:</strong> <span id="output-birthdate">-</span></p>
+                        <p><strong>Gender:</strong> <span id="output-gender">-</span></p>
+                        <p><strong>Pesan:</strong> <span id="output-messages">-</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jangue. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
